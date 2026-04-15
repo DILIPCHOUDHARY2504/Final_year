@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ethereal-dark text-ethereal-text min-h-screen text-base antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-ethereal-card shadow-lg backdrop-blur-md border border-ethereal-border rounded-2xl;
+  }
+  
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-xl border border-ethereal-border rounded-2xl;
+  }
+
+  .glow-text {
+    text-shadow: 0 0 10px rgba(155, 139, 244, 0.3);
+  }
+  
+  .glow-box {
+    box-shadow: 0 0 30px rgba(155, 139, 244, 0.1);
+  }
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1d2d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a2d3d;
+}
